@@ -1,0 +1,64 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{99454424-8C95-52D5-8F4E-CF5562E88F3A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6D854822-A7FD-5A10-9E25-8FCDF1F88834}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PaymentSystem.Domain", "src\PaymentSystem.Domain\PaymentSystem.Domain.csproj", "{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PaymentSystem.Application", "src\PaymentSystem.Application\PaymentSystem.Application.csproj", "{02505C6F-366D-56C6-8FAF-0E038B0817BD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PaymentSystem.DataAccess", "src\PaymentSystem.DataAccess\PaymentSystem.DataAccess.csproj", "{CD6E7B71-DF22-5088-B72E-BB81746C764B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PaymentSystem.Infrastructure", "src\PaymentSystem.Infrastructure\PaymentSystem.Infrastructure.csproj", "{E01714B7-2B0C-5041-92A5-8C49D23A883F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PaymentSystem.Api", "src\PaymentSystem.Api\PaymentSystem.Api.csproj", "{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02505C6F-366D-56C6-8FAF-0E038B0817BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02505C6F-366D-56C6-8FAF-0E038B0817BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02505C6F-366D-56C6-8FAF-0E038B0817BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02505C6F-366D-56C6-8FAF-0E038B0817BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD6E7B71-DF22-5088-B72E-BB81746C764B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD6E7B71-DF22-5088-B72E-BB81746C764B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD6E7B71-DF22-5088-B72E-BB81746C764B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD6E7B71-DF22-5088-B72E-BB81746C764B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E01714B7-2B0C-5041-92A5-8C49D23A883F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E01714B7-2B0C-5041-92A5-8C49D23A883F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E01714B7-2B0C-5041-92A5-8C49D23A883F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E01714B7-2B0C-5041-92A5-8C49D23A883F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3E4D7856-8026-5EAC-BD3C-3887CCF0BC5E} = {99454424-8C95-52D5-8F4E-CF5562E88F3A}
+		{02505C6F-366D-56C6-8FAF-0E038B0817BD} = {99454424-8C95-52D5-8F4E-CF5562E88F3A}
+		{CD6E7B71-DF22-5088-B72E-BB81746C764B} = {99454424-8C95-52D5-8F4E-CF5562E88F3A}
+		{E01714B7-2B0C-5041-92A5-8C49D23A883F} = {99454424-8C95-52D5-8F4E-CF5562E88F3A}
+		{499CA0E3-ACB8-5365-A7FF-78BFF28DC76F} = {99454424-8C95-52D5-8F4E-CF5562E88F3A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {125FAD93-EE9F-5F16-BA18-7DFB39BCF918}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,31 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+TestResults/
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Local settings / secrets
+appsettings.Local.json
+*.env
